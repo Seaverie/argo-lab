@@ -14,4 +14,4 @@ spec:
     spec:
       containers:
         - name: site
-          image: ghcr.io/seaverie/practicing-ci-cd:744e80a296926d2d4558dfcd5e86d4ab3cf1a1a6 
+          image: ghcr.io/seaverie/practicing-ci-cd:ec175d7787c0e3a129becab4f865036d75dafcc5 
